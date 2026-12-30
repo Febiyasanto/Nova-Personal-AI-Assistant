@@ -1,12 +1,18 @@
 # Nova – Personal AI Assistant
 
-**Nova** is a web-based personal productivity assistant designed to help users manage everyday activities through a simple and modern interface. It combines an interactive chat interface, personal notes, task management, and text summarization in one application.
+<p align="center">
+  <strong>Your Personal Productivity Companion</strong>
+</p>
+
+Nova is a web-based personal AI assistant designed to simplify everyday activities through an intuitive and modern interface. It brings chat assistance, personal notes, task management, and text summarization together in one application.
+
+---
 
 ## Overview
 
-Nova aims to make daily productivity easier by bringing essential assistant features together in a single platform. Users can organize their thoughts, manage tasks, save important notes, and summarize text efficiently.
+Nova helps users organize their daily activities, manage important information, and improve productivity. It combines a Flask backend, an interactive frontend, and SQLite database storage.
 
-The application includes a local demo mode, allowing users to explore its core features without configuring an external AI service.
+The application also supports a local demo mode, allowing users to explore its core functionality without configuring an external AI service.
 
 ## Features
 
@@ -14,10 +20,32 @@ The application includes a local demo mode, allowing users to explore its core f
 - **Chat History:** Stores conversations using a local database.
 - **Personal Notes:** Create, save, view, and delete notes.
 - **Task Management:** Add tasks, mark them as completed, and delete them.
-- **Text Summarizer:** Converts long text into concise bullet-point summaries.
+- **Text Summarizer:** Converts longer text into concise bullet-point summaries.
 - **Local Demo Mode:** Provides basic functionality without an OpenAI API key.
 - **Database Storage:** Uses SQLite to persist notes, tasks, and conversations.
 - **Responsive Interface:** Clean and user-friendly dashboard.
+
+---
+
+## Screenshots
+
+### 1. AI Assistant
+
+![Nova AI Assistant](screenshots/ai-assistant.png)
+
+### 2. Notes Management
+
+![Nova Notes](screenshots/Notes.png)
+
+### 3. Task Management
+
+![Nova Tasks](screenshots/task.png)
+
+### 4. Text Summarizer
+
+![Nova Text Summarizer](screenshots/summarizer.png)
+
+---
 
 ## Technologies Used
 
@@ -33,27 +61,48 @@ The application includes a local demo mode, allowing users to explore its core f
 | OpenAI API | AI-powered responses and summaries |
 | python-dotenv | Environment configuration |
 
+---
+
 ## Project Structure
 
-- `app.py` – Main Flask application.
-- `templates/` – HTML templates.
-- `static/css/` – Stylesheets.
-- `static/js/` – Frontend JavaScript.
-- `static/images/` – Application images and assets.
-- `instance/` – Local database storage.
-- `requirements.txt` – Python dependencies.
-- `.env` – Environment configuration.
-- `.gitignore` – Files excluded from version control.
+```text
+AI_Assistant/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── screenshots/
+│   ├── ai-assistant.png
+│   ├── Notes.png
+│   ├── task.png
+│   └── summarizer.png
+│
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── app.js
+│
+└── templates/
+    └── index.html
+```
+
+---
 
 ## Installation and Setup
 
-1. Clone or download the project repository.
+1. Clone or download this repository.
 2. Open the project folder in a terminal.
-3. Create and activate a Python virtual environment.
-4. Install the dependencies listed in `requirements.txt`.
-5. Configure the environment variables in the `.env` file.
-6. Start the Flask application.
-7. Open the application in your browser at `http://127.0.0.1:5000`.
+3. Create a Python virtual environment.
+4. Activate the virtual environment.
+5. Install the dependencies from `requirements.txt`.
+6. Configure environment variables in a local `.env` file if AI integration is required.
+7. Start the Flask application.
+8. Open the application in your browser.
+
+**Local application URL:** `http://127.0.0.1:5000`
 
 ## Configuration
 
@@ -61,9 +110,11 @@ Nova supports optional OpenAI API integration.
 
 Without an API key, the application operates in local demo mode. Notes, tasks, and local text summarization remain available.
 
-To enable AI-powered chat and summarization, configure a valid OpenAI API key privately in the local environment file.
+To enable AI-powered chat and summarization, configure a valid OpenAI API key privately in your local environment file.
 
-**Security Note:** Never upload API keys, passwords, or other private credentials to GitHub.
+**Security:** Never upload API keys, passwords, or private credentials to GitHub.
+
+---
 
 ## API Endpoints
 
@@ -82,9 +133,10 @@ To enable AI-powered chat and summarization, configure a valid OpenAI API key pr
 | DELETE | `/api/tasks/<task_id>` | Delete a task |
 | POST | `/api/summary` | Generate a text summary |
 
+---
+
 ## Future Enhancements
 
-- Improved AI-powered conversational capabilities.
 - User registration and authentication.
 - Voice input and voice responses.
 - Advanced note organization and search.
@@ -92,6 +144,9 @@ To enable AI-powered chat and summarization, configure a valid OpenAI API key pr
 - Export notes and summaries.
 - Cloud database integration.
 - Personalized assistant preferences.
+- Enhanced AI-powered conversational capabilities.
+
+---
 
 ## Learning Outcomes
 
@@ -99,17 +154,23 @@ This project demonstrates practical knowledge of:
 
 - Full-stack web application development.
 - Python and Flask backend development.
-- REST API design and integration.
+- REST API development and integration.
 - Database operations using SQLite.
 - Frontend and backend communication.
 - Third-party AI API integration.
 - Application testing and debugging.
 
+---
+
 ## Author
 
 **Febiya S Anto**
 
-GitHub: [Febiyasanto](https://github.com/Febiyasanto)
+GitHub: [@Febiyasanto](https://github.com/Febiyasanto)
+
+Project Repository: [Nova – Personal AI Assistant](https://github.com/Febiyasanto/Nova-Personal-AI-Assistant)
+
+---
 
 ## License
 
